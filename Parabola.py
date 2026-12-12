@@ -2,10 +2,10 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 # Generate x values from -10 to 10
-x = np.linspace(-10, 10, 400)
+x = np.linspace(-10, 10, 20)
 
 # Calculate corresponding y values for a simple parabola y = x^2
-y = x**4 - 2*x**3 + 2
+y = x**3
 
 # Create the plot
 plt.figure(figsize=(8, 6))
